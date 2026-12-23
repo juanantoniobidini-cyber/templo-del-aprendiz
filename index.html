@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c1433">
+<title>El Templo del Aprendiz</title>
+<meta name="description" content="Un juego de acertijos sobre el simbolismo del primer grado.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3 30 28H2Z' fill='%23d3a548'/><circle cx='16' cy='20' r='4' fill='%230c1433'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section id="porch" hidden>
+  <div class="doors" aria-hidden="true"><div class="leaf left"><i></i><i></i></div><div class="leaf right"><i></i><i></i></div></div>
+  <div class="porch-copy">
+    <h1>El Templo del Aprendiz</h1>
+    <p>Adentro está oscuro. Once acertijos guardan once luces, y cada una que enciendas traerá a un hermano a su lugar.</p>
+    <button id="knock" class="primary">Golpear la puerta</button>
+    <p id="knocks" role="status">Tres golpes abren.</p>
+  </div>
+</section>
+
+<div id="temple">
+  <header>
+    <strong>El Templo del Aprendiz</strong>
+    <span id="count" role="status"></span>
+    <button id="sound" class="plain" aria-pressed="true">Sonido: sí</button>
+  </header>
+  <main>
+    <div id="stage"></div>
+    <div id="speech" hidden></div>
+    <section id="index">
+      <h2>Los trabajos</h2>
+      <p id="next"></p>
+      <ol id="list"></ol>
+    </section>
+  </main>
+  <footer>
+    <p>Los usos cambian según el rito, la obediencia y la logia. Ante una diferencia, vale lo que enseñe tu Segundo Vigilante. Este juego no incluye signos, toques ni palabras.</p>
+    <p>Compañero y Maestro tendrán su propio templo más adelante.</p>
+    <p>Tu avance queda guardado solo en este dispositivo. <button id="reset" class="plain">Empezar de nuevo</button></p>
+  </footer>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+<noscript>Este juego necesita JavaScript para funcionar.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
